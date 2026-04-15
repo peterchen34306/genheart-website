@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GenHeart Inc | Student-Led Heart Health</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --brand-red: #e11d48;
+            --brand-dark: #1f2937;
+            --brand-light: #f8fafc;
+            --text-gray: #4b5563;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Inter', sans-serif; color: var(--brand-dark); line-height: 1.6; background-color: white; }
+
+        /* Navigation */
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 8%; background: white; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .logo { font-weight: 700; font-size: 1.5rem; color: var(--brand-red); text-decoration: none; display: flex; align-items: center; gap: 10px; }
+        .nav-links { display: flex; gap: 30px; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--brand-dark); font-weight: 500; font-size: 0.95rem; transition: 0.3s; }
+        .nav-links a:hover { color: var(--brand-red); }
+        .btn-nav { background: var(--brand-red); color: white !important; padding: 10px 20px; border-radius: 50px; }
+
+        /* Hero Section */
+        .hero { position: relative; height: 85vh; background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=2070&auto=format&fit=crop'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; text-align: center; color: white; padding: 0 20px; }
+        .hero-content h1 { font-size: 3.5rem; font-weight: 800; margin-bottom: 20px; max-width: 900px; line-height: 1.2; }
+        .hero-content p { font-size: 1.25rem; margin-bottom: 30px; max-width: 650px; margin-inline: auto; opacity: 0.9; }
+
+        /* Shared Layouts */
+        .section { padding: 100px 12%; }
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+        h2 { font-size: 2.5rem; margin-bottom: 25px; color: var(--brand-dark); }
+        p { color: var(--text-gray); margin-bottom: 20px; font-size: 1.1rem; }
+
+        /* Cards Section */
+        .services-bg { background: var(--brand-light); }
+        .card-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 50px; }
+        .card { background: white; padding: 40px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.05); border-bottom: 4px solid transparent; transition: 0.4s; }
+        .card:hover { border-bottom-color: var(--brand-red); transform: translateY(-10px); }
+        .card i { font-size: 2.5rem; color: var(--brand-red); margin-bottom: 20px; }
+
+        /* Donate & Login Box */
+        .box-feature { background: white; border: 1px solid #e5e7eb; padding: 40px; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        .input-group { margin-bottom: 15px; }
+        input { width: 100%; padding: 12px; border: 1px solid #d1d5db; border-radius: 8px; margin-top: 5px; }
+        .btn-full { width: 100%; background: var(--brand-red); color: white; border: none; padding: 14px; border-radius: 8px; font-weight: 600; cursor: pointer; margin-top: 10px; }
+
+        /* Footer */
+        footer { background: var(--brand-dark); color: white; padding: 80px 12% 40px; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 50px; border-bottom: 1px solid #374151; padding-bottom: 50px; margin-bottom: 30px; }
+        .footer-logo { font-size: 1.5rem; font-weight: 700; margin-bottom: 20px; color: white; text-decoration: none; display: block; }
+
+        @media (max-width: 768px) {
+            .grid-2 { grid-template-columns: 1fr; gap: 40px; }
+            .hero-content h1 { font-size: 2.2rem; }
+            nav { padding: 15px 5%; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo"><i class="fa-solid fa-heart-pulse"></i> GenHeart</a>
+        <div class="nav-links">
+            <a href="#about">Who We Are</a>
+            <a href="#services">Our Impact</a>
+            <a href="#contact">Locations</a>
+            <a href="#login">Volunteer Login</a>
+            <a href="#donate" class="btn-nav">Donate Now</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Young Hearts Caring for the Community</h1>
+            <p>We are a student-led NFP dedicated to preventing strokes through advanced mobile heart screening for the elderly and disadvantaged.</p>
+            <a href="#donate" class="btn-nav" style="padding: 15px 40px; font-size: 1.1rem; text-decoration: none;">Support Our Mission</a>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="grid-2">
+            <div>
+                <img src="https://images.unsplash.com/photo-1581056771107-24ca5f033842?q=80&w=2070&auto=format&fit=crop" alt="Elderly heart care" style="width: 100%; border-radius: 20px; box-shadow: 20px 20px 0px var(--brand-red);">
+            </div>
+            <div>
+                <span style="color: var(--brand-red); font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">Who We Are</span>
+                <h2>Registered Sydney Non-for-Profit</h2>
+                <p>GenHeart Inc is established and managed entirely by high school students. We strive to encourage young students to care more about disadvantaged people and pro-actively screen diseases.</p>
+                <p>By empowering youth with advanced technology, we turn compassionate students into community health advocates, focusing on those who need it most.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section services-bg">
+        <div style="text-align: center; margin-bottom: 60px;">
+            <h2>Our Life-Saving Service</h2>
+            <p style="max-width: 700px; margin-inline: auto;">We focus on Atrial Fibrillation (AFib), the silent trigger of strokes, providing professional-grade screenings at no cost.</p>
+        </div>
+        <div class="card-container">
+            <div class="card">
+                <i class="fa-solid fa-microscope"></i>
+                <h3>Advanced Screening</h3>
+                <p>We utilize portable, advanced medical equipment to detect irregular heart rhythms on the spot, specifically targeting AFib.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-bell"></i>
+                <h3>Patient Monitoring</h3>
+                <p>We don't just screen; we monitor progress and send reminders to patients to ensure they visit a specialist for follow-up care.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-users"></i>
+                <h3>Youth Leadership</h3>
+                <p>Providing students with hands-on philanthropic experience and fostering a culture of medical proactive care.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="login" class="section">
+        <div class="grid-2">
+            <div class="box-feature">
+                <h3>Volunteer Portal</h3>
+                <p style="font-size: 0.9rem;">Client Management System Access</p>
+                <div class="input-group">
+                    <label>Username</label>
+                    <input type="text" placeholder="Enter your ID">
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="••••••••">
+                </div>
+                <button class="btn-full">Login to CMS</button>
+            </div>
+            <div id="donate" class="box-feature" style="background: var(--brand-dark); color: white; border: none;">
+                <h3 style="color: white;">Make a Donation</h3>
+                <p style="color: #9ca3af; font-size: 0.9rem;">Your support funds portable medical units.</p>
+                <div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 12px; margin: 20px 0;">
+                    <p style="color: white; margin-bottom: 5px;">Bank Transfer (EFT)</p>
+                    <p style="font-size: 0.85rem; margin-bottom: 0;">Account Name: <strong>GenHeart Inc</strong></p>
+                    <p style="font-size: 0.85rem;">Account Number: ________________</p>
+                </div>
+                <p style="font-size: 0.8rem; color: #9ca3af;">*GenHeart Inc is a registered Sydney charity.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-grid">
+            <div>
+                <a href="#" class="footer-logo"><i class="fa-solid fa-heart-pulse"></i> GenHeart Inc</a>
+                <p style="color: #9ca3af;">Empowering students to provide life-saving heart screenings for the Sydney community.</p>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 20px;">Partner Schools</h4>
+                <ul style="list-style: none; color: #9ca3af; line-height: 2;">
+                    <li>Kembala School</li>
+                    <li>Pymble Ladies' College</li>
+                    <li>Roseville College</li>
+                </ul>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 20px;">Contact</h4>
+                <p style="color: #9ca3af;">Email: <a href="/cdn-cgi/l/email-protection#3d54535b527d55585c4f494e0955585c4f494e13524f5a135c48" style="color: var(--brand-red); text-decoration: none;"><span class="__cf_email__" data-cfemail="e28b8c848da28a8783909691d68a8783909691cc8d9085cc8397">[email&#160;protected]</span></a></p>
+                <p style="color: #9ca3af;">Location: Sydney, NSW</p>
+            </div>
+        </div>
+        <div style="text-align: center; color:
